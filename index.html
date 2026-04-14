@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeCraft Roblox Academy</title>
+    <meta name="description" content="Belajar coding interaktif dan menyenangkan menggunakan Roblox Studio & Lua.">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700;800&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 1. Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Code<span>Craft</span></a>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#program">Program</a>
+                <a href="#showcase">Showcase</a>
+                <a href="#about">About</a>
+            </div>
+            <div class="nav-right">
+                <a href="#join" class="btn-primary">Daftar Sekarang</a>
+                <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle Navigation">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="mobile-nav" id="mobile-nav">
+            <a href="#home">Home</a>
+            <a href="#program">Program</a>
+            <a href="#showcase">Showcase</a>
+            <a href="#about">About</a>
+        </div>
+    </nav>
+
+    <!-- 2. Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-bg-shapes">
+            <div class="shape circle shape-1"></div>
+            <div class="shape square shape-2"></div>
+            <div class="shape triangle shape-3"></div>
+            <div class="shape line shape-4"></div>
+            <div class="shape circle outline shape-5"></div>
+            <div class="shape square outline shape-6"></div>
+        </div>
+        
+        <div class="container hero-content">
+            <h1>Ciptakan Game <span class="highlight">Impianmu</span> di Roblox!</h1>
+            <p>Belajar coding interaktif dan menyenangkan menggunakan Roblox Studio & Lua. Dari pemula hingga jadi pembuat game inovatif.</p>
+            <a href="#program" class="btn-primary btn-lg">Mulai Belajar</a>
+            
+            <div class="video-wrapper">
+                <iframe src="https://www.youtube.com/embed/QSA2hzrMXiA?si=nIWk-Sz9UrrqN3Ao" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. Quote Section -->
+    <section class="quote-section">
+        <div class="container">
+            <blockquote>
+                "Mengubah waktu bermain menjadi waktu berkarya dengan bimbingan mentor berpengalaman."
+            </blockquote>
+            <p class="sponsor">— CodeCraft Academy Team</p>
+        </div>
+    </section>
+
+    <!-- 4. Feature 1 (Dark Section) -->
+    <section id="program" class="feature-section dark-section">
+        <div class="container feature-grid">
+            <div class="feature-content">
+                <h2>Belajar Berbasis Praktik</h2>
+                <p>Kami percaya bahwa cara terbaik untuk belajar coding adalah dengan membuat sesuatu yang nyata. Di sini, kamu akan langsung mempraktekkan teori ke dalam game buatanmu sendiri!</p>
+                <ul class="feature-list">
+                    <li><i class="fas fa-check-circle"></i> Praktik langsung di Roblox Studio.</li>
+                    <li><i class="fas fa-check-circle"></i> Pemahaman logika pemrograman Lua.</li>
+                    <li><i class="fas fa-check-circle"></i> Hasil akhir berupa game yang bisa dimainkan bersama teman.</li>
+                </ul>
+                <a href="#join" class="btn-secondary">Lihat Kurikulum</a>
+            </div>
+            <div class="feature-image-wrapper">
+                <img src="assets/images/feature_mockup_1775997163102.png" alt="Belajar Coding" class="feature-img">
+                <div class="img-accent-box"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Feature 2 (Grid - 4 Cards) -->
+    <section id="showcase" class="why-us-section">
+        <div class="container">
+            <h2 class="text-center">Kenapa Memilih Kami?</h2>
+            <div class="cards-grid">
+                <!-- Card 1 -->
+                <div class="card">
+                    <div class="icon-box"><i class="fas fa-gamepad"></i></div>
+                    <h3>Roblox Studio</h3>
+                    <p>Mulai berkarya menggunakan engine game populer yang intuitif dan menyenangkan.</p>
+                    <a href="#" class="learn-more">Learn more <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <!-- Card 2 -->
+                <div class="card">
+                    <div class="icon-box"><i class="fas fa-code"></i></div>
+                    <h3>Bahasa Lua</h3>
+                    <p>Pelajari bahasa script Lua yang powerful namun ramah bagi pemula.</p>
+                    <a href="#" class="learn-more">Learn more <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <!-- Card 3 -->
+                <div class="card">
+                    <div class="icon-box"><i class="fas fa-chalkboard-teacher"></i></div>
+                    <h3>Mentor Ahli</h3>
+                    <p>Dibimbing langsung oleh praktisi dan pengembang game berpengalaman.</p>
+                    <a href="#" class="learn-more">Learn more <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <!-- Card 4 -->
+                <div class="card">
+                    <div class="icon-box"><i class="fas fa-rocket"></i></div>
+                    <h3>Proyek Nyata</h3>
+                    <p>Hasilkan portofolio nyata berupa game yang dapat dipublikasikan dan dimainkan.</p>
+                    <a href="#" class="learn-more">Learn more <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Feature 3 (Reverse Layout) -->
+    <section id="about" class="feature-section reverse-layout">
+        <div class="container feature-grid">
+            <div class="feature-image-wrapper">
+                <img src="assets/images/feature_reverse_1775997187923.png" alt="Langkah Awal Developer" class="feature-img">
+                <div class="img-accent-box left"></div>
+            </div>
+            <div class="feature-content">
+                <h2>Langkah Awal Menjadi Developer</h2>
+                <p>Tidak perlu pengalaman coding sebelumnya. Kurikulum kami didesain khusus agar mudah dipahami, interaktif, dan langsung memberikan hasil yang bisa kamu saksikan di layarmu.</p>
+                <a href="#join" class="btn-primary">Mulai Karirmu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Form / CTA Section -->
+    <section id="join" class="cta-section">
+        <div class="container">
+            <div class="cta-box">
+                <h2>Siap Membangun Game Pertamamu?</h2>
+                <p>Tinggalkan email dan namamu untuk mendapatkan akses coba gratis kelas pertama kami!</p>
+                <form class="cta-form" onsubmit="event.preventDefault(); alert('Terima kasih telah mendaftar!');">
+                    <input type="text" placeholder="Nama Lengkap" required>
+                    <input type="email" placeholder="Alamat Email" required>
+                    <button type="submit" class="btn-primary btn-block">Gabung Akademi</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Footer -->
+    <footer class="footer dark-section relative">
+        <div class="footer-bg-shapes">
+            <div class="shape circle outline shape-footer-1"></div>
+            <div class="shape triangle shape-footer-2"></div>
+            <div class="shape line shape-footer-3"></div>
+            <div class="shape square shape-footer-4"></div>
+        </div>
+
+        <div class="container">
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#program">Program</a>
+                <a href="#showcase">Showcase</a>
+                <a href="#about">About</a>
+                <a href="#join">Daftar</a>
+            </div>
+            
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-discord"></i></a>
+            </div>
+            
+            <div class="copyright">
+                &copy; 2026 CodeCraft Roblox Academy. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const toggleBtn = document.getElementById('mobile-menu-toggle');
+        const mobileNav = document.getElementById('mobile-nav');
+
+        toggleBtn.addEventListener('click', () => {
+            mobileNav.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
